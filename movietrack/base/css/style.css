@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8dddf;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.auth-block {
+    background: rgb(226, 167, 192);
+    padding: 20px;
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 20px;
+}
+
+.main-block {
+    align-self: center;
+    max-width: 500px;
+    background: rgb(226, 167, 192);
+    padding: 20px;
+    border-radius: 20px
+}
+
+input, textarea, select, button {
+    width: 500px;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border-color: rgb(226, 167, 192);
+    box-sizing: border-box;
+}
+
+button {
+    background: rgb(203, 243, 251);
+
+}

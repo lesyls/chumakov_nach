@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Movietrack</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="message" class="message"></div>
+
+
+        <div id="authBlock" class="auth-block">
+            <h2>Вход</h2>
+            <form id="loginForm">
+                <input type="text" id="username" placeholder="Логин" required>
+                <input type="password" id="password" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+        </div>
+
+
+        <div id="mainBlock" class="main-block">
+            <div class="header">
+                <h2>Мои фильмы</h2>
+                <button class="logout-btn" onclick="logout()">Выйти</button>
+            </div>
+
+        <div>
+            <button onclick="loadMovies()">Загрузить мой список</button>
+        </div>
+
+            <div class="add-form">
+                <h3>Добавить фильм</h3>
+                <input type="text" id="title" placeholder="Название">
+                <textarea id="description" placeholder="Описание" rows="3"></textarea>
+                <input type="number" id="rating" placeholder="Рейтинг (1-10)" min="1" max="10">
+                <select id="genre"></select>
+                <button onclick="addMovie()">Добавить</button>
+            </div>
+
+
+            <div class="search">
+                <input type="text" id="search" placeholder="Поиск по названию..." onkeyup="searchMovies()">
+            </div>
+
+
+            <div id="moviesList" class="movies-grid"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
